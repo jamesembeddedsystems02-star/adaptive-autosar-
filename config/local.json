@@ -1,0 +1,19 @@
+{
+    "unicast": "127.0.0.1",
+    "network": "vsomeip_local",
+    "logging": {
+        "level": "warning",
+        "console": "true",
+        "file": { "enable": "false" },
+        "dlt": "false",
+        "version": { "enable": "false" }
+    },
+    "applications": [
+        { "name": "radar_provider", "id": "0x1001" },
+        { "name": "fusion_consumer", "id": "0x2001" }
+    ],
+    "routing": "radar_provider",
+    "service-discovery": {
+        "enable": "false"
+    }
+}
