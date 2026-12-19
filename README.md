@@ -1,4 +1,4 @@
-# Adaptive AUTOSAR over Ethernet: SOME/IP radar demo (C++17)
+# Adaptive AUTOSAR over Ethernet: SOME/IP Radar Demo (C++17)
 
 Two Adaptive AUTOSAR style applications that talk **SOME/IP over Ethernet**, built to run on two Ubuntu VMs in VirtualBox (or on one machine for a quick try).
 
@@ -114,3 +114,8 @@ All on Ubuntu 24.04, g++ 13.3, vsomeip 3.5.11. Details in [TEST_REPORT.md](docs/
 ## Scope
 
 This is a learning and prototyping project. It shows how an Adaptive application, its generated proxy/skeleton and a SOME/IP binding fit together on a real network. It is **not** a certified AUTOSAR stack: code generation, manifests, E2E protection, security, Execution Management and the other functional clusters are simplified or left out (see the table in [ARCHITECTURE.md](docs/ARCHITECTURE.md#deliberate-simplifications)). vsomeip is licensed under MPL-2.0 and is downloaded and built separately; it is not part of this repository.
+
+## Related projects
+
+- [AraConfig — Adaptive AUTOSAR ARXML Configuration Toolchain](https://github.com/jamesembeddedsystems02-star/adaptive-autosar-tool-)
+- [Jetson Nano Simulator Online: JetSim](https://github.com/jamesembeddedsystems02-star/jetson-nano-virtual-Simulator-)
